@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MEPT A2 Random Speaking Picker | NOVA</title>
+<style>
+:root{color-scheme:dark;--bg:#07182d;--panel:#102946;--panel2:#122f50;--card:#183c63;--accent:#ffcc6a;--txt:#f6f9fe;--muted:#a7b9cf;--line:#35506d;--green:#76ddba}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 20% 8%,#1a4069 0%,#0b1f39 33%,#07172a 70%);color:var(--txt)}body{padding:24px}button,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.wrap{max-width:1140px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:21px}.brand{display:flex;gap:15px;align-items:center}.mark{background:#e9f1fe;color:#263e67;display:grid;place-items:center;border-radius:14px;width:58px;height:58px;font-weight:900;font-size:22px;letter-spacing:-.07em}.kicker{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}h1{margin:2px 0 0;font-size:clamp(23px,3vw,33px);line-height:1.14}.small{font-size:13px;color:var(--muted)}.tag{border:1px solid var(--line);background:#0c2540;border-radius:999px;padding:9px 13px;color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px}.main{min-width:0}.stage{background:linear-gradient(148deg,#1b436c,#0e2a4a);border:1px solid #3b5a7b;box-shadow:0 22px 70px #010b18a0;border-radius:23px;padding:30px;min-height:450px;display:flex;flex-direction:column;position:relative;overflow:hidden}.stage:before{content:"";position:absolute;right:-105px;top:-135px;width:380px;height:380px;border:60px solid #ffffff08;border-radius:100%;pointer-events:none}.stage>*{position:relative}.stageHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.topic{color:var(--accent);text-transform:uppercase;font-size:14px;letter-spacing:.15em;font-weight:800}.number{font-size:14px;color:#ced9e7}.question{margin:auto 0;min-height:175px;display:flex;align-items:center;font-size:clamp(31px,4.25vw,59px);font-weight:760;line-height:1.17;letter-spacing:-.035em;max-width:100%;text-wrap:balance}.stageBottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#d9e9fa}.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}.bar{height:7px;border-radius:40px;background:#2d4a68;margin-top:20px;overflow:hidden}.bar>div{height:100%;width:0%;background:var(--accent);transition:width .25s}.toolbar{display:flex;flex-wrap:wrap;gap:11px;margin-top:16px}.btn{border:1px solid #4f6e90;border-radius:12px;padding:13px 18px;background:#173b61;color:var(--txt);font-weight:700;transition:filter .15s, transform .15s}.btn:hover{filter:brightness(1.16)}.btn:active{transform:translateY(1px)}.btn.primary{background:var(--accent);color:#172840;border-color:var(--accent);flex:1;font-size:17px}.btn:disabled{opacity:.4;cursor:not-allowed}.panel{background:#102946cf;border:1px solid #3b5879;border-radius:22px;padding:20px;margin-bottom:16px}.panel h2{margin:0 0 14px;font-size:18px}.field{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}.select{background:#0a1e35;color:#f3f7fe;border:1px solid #4c6681;width:100%;border-radius:11px;padding:12px;font-size:15px}.timer{text-align:center;font-size:69px;font-weight:800;letter-spacing:-.07em;font-variant-numeric:tabular-nums;margin:8px 0 14px}.timer.alert{color:#ffaa89}.timerActions{display:flex;gap:8px}.timerActions .btn{flex:1;padding:10px 8px}.hintBox{background:#0c2239;border-radius:12px;padding:13px 14px;line-height:1.6;margin-top:11px;color:#e0e9f6}.hintBox p{margin:0 0 6px}.hintBox p:last-child{margin:0}.help{font-size:12px;color:var(--muted);line-height:1.6}.footer{padding:8px 2px;color:var(--muted);font-size:12px}.check{display:flex;align-items:center;gap:10px;margin:12px 0;color:#e0e9f6;font-size:14px}.check input{accent-color:#e1bb71;width:17px;height:17px}button.textlink{padding:0;background:none;border:none;color:var(--accent);font-size:13px;text-decoration:underline}.allList{display:none;margin-top:16px;max-height:380px;overflow:auto;padding:16px 20px;background:#0c223a;border-radius:14px}.allList.open{display:block}.allList h3{font-size:15px;margin:18px 0 6px;color:var(--accent)}.allList h3:first-child{margin-top:0}.allList li{margin:7px 0;line-height:1.5}.offline{border:1px solid #45617d;background:#092039;margin-top:15px;padding:12px;border-radius:12px;font-size:12px;color:#d0e0ef}.screenOnly{}body.fullscreen{padding:10px}body.fullscreen .wrap{max-width:none}body.fullscreen .stage{min-height:calc(100vh - 200px)}body.fullscreen .question{font-size:clamp(40px,5vw,84px)}
+@media(max-width:850px){body{padding:15px}.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr;gap:12px}.panel{margin:0}.stage{min-height:370px;padding:22px}.question{font-size:clamp(28px,5vw,48px)}.tag{display:none}}
+@media(max-width:520px){.side{display:block}.panel{margin-bottom:12px}.toolbar .btn{padding:11px 14px}.question{font-size:32px}.stage{min-height:340px}.stageHead{font-size:12px}}
+
+.auth-screen{max-width:460px;margin:8vh auto 24px;padding:28px;background:#102946;border:1px solid #3b5879;border-radius:22px;box-shadow:0 22px 70px #010b18a0}
+.auth-screen h2{margin:0 0 8px;font-size:26px}.auth-screen p{color:#a7b9cf;line-height:1.55}.auth-screen label{display:block;margin:16px 0 7px;color:#dce8f6;font-size:14px}.auth-screen input{width:100%;padding:13px;border-radius:10px;border:1px solid #4c6681;background:#0a1e35;color:#f6f9fe;font:inherit}.auth-screen button{width:100%;margin-top:18px;padding:13px;border:0;border-radius:11px;background:#ffcc6a;color:#172840;font-weight:800;font:inherit;cursor:pointer}.auth-message{min-height:24px;color:#ffbd9e;font-size:13px;margin-top:12px}.auth-toolbar{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:0 0 14px;color:#d7e5f5;font-size:13px}.auth-toolbar button{border:1px solid #4f6e90;border-radius:10px;padding:8px 12px;background:#173b61;color:#f6f9fe;font-weight:700}
+[hidden]{display:none!important}
+@media(max-width:520px){.auth-screen{margin:4vh 0 20px;padding:22px}}
+
+</style>
+</head>
+<body>
+<section class="auth-screen" id="novaLoginPanel">
+  <div class="kicker">NOVA • Classroom Practice</div>
+  <h2>Login to NOVA-MEPT</h2>
+  <p>Admin က ဖန်တီးပေးထားတဲ့ Email နဲ့ Password ကို အသုံးပြုပြီး ဝင်ပါ။ Account အသစ်ကို ဒီစာမျက်နှာမှာ ကိုယ်တိုင် Register လုပ်လို့မရပါ။</p>
+  <form id="novaLoginForm">
+    <label for="novaEmail">Email</label>
+    <input id="novaEmail" type="email" autocomplete="username" required placeholder="Email ထည့်ပါ">
+    <label for="novaPassword">Password</label>
+    <input id="novaPassword" type="password" autocomplete="current-password" required placeholder="Password ထည့်ပါ">
+    <button id="novaLoginButton" type="submit">Login</button>
+  </form>
+  <div class="auth-message" id="novaLoginMessage" role="status" aria-live="polite"></div>
+</section>
+<div class="auth-toolbar" id="novaAuthToolbar" hidden>
+  <span id="novaSignedInAs"></span>
+  <button id="novaLogout" type="button">Logout</button>
+</div>
+<div class="wrap" id="protectedApp" hidden>
+<header class="top"><div class="brand"><div class="mark">N</div><div><div class="kicker">NOVA • Classroom Practice</div><h1>MEPT A2 Random Speaking Picker</h1></div></div><div class="tag">20 TOPICS &nbsp; • &nbsp; 100 QUESTIONS &nbsp; • &nbsp; OFFLINE READY</div></header>
+<div class="layout">
+<main class="main">
+<section class="stage" aria-live="polite"><div class="stageHead"><span class="topic" id="topic">Environmental Problems</span><span class="number" id="counter">Question 1 / 100</span></div><div class="question" id="question">Loading question…</div><div class="stageBottom"><span class="badge"><span class="dot"></span> Speak for 30–45 seconds</span><span class="small" id="remaining">99 questions remaining</span></div><div class="bar" aria-hidden="true"><div id="progress"></div></div></section>
+<div class="toolbar"><button class="btn primary" id="next">🎲 &nbsp; NEXT RANDOM QUESTION</button><button class="btn" id="prev" title="Go back to previous question">← Previous</button><button class="btn" id="shuffle" title="Reset and reshuffle">↻ Restart</button><button class="btn" id="fullscreen">⛶ Full Screen</button></div>
+<div class="toolbar"><button class="btn" id="hints">💡 Show Answer Steps</button><button class="btn" id="copy">⧉ Copy Question</button><button class="btn" id="listToggle">☷ View All Questions</button></div>
+<div class="hintBox" id="hintBox" hidden><p><strong>Answer:</strong> Give a short direct answer.</p><p><strong>Detail:</strong> Explain why, how, or when.</p><p><strong>Example:</strong> Give a simple real-life example.</p><p><strong>Teacher follow-up:</strong> “Why?” / “Can you tell me more?” / “Have you ever tried that?”</p></div>
+<div class="allList" id="allList"></div>
+</main>
+<aside class="side">
+<section class="panel"><h2>Choose Topics</h2><label class="field" for="filter">Question category</label><select class="select" id="filter"><option value="ALL">All 20 topics (random)</option></select><label class="check"><input type="checkbox" id="avoid" checked/> No repeat until round ends</label><div class="help">Changing the category starts a new shuffled round. Answers are intentionally hidden, so students respond in their own words.</div></section>
+<section class="panel"><h2>Speaking Timer</h2><div id="timer" class="timer">00:45</div><label class="field" for="seconds">Time limit</label><select id="seconds" class="select"><option value="30">30 seconds</option><option value="45" selected>45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select><div class="timerActions" style="margin-top:12px"><button class="btn" id="start">▶ Start</button><button class="btn" id="resetTimer">↻ Reset</button></div><p class="help">Keyboard: <b>Space</b> = next question, <b>T</b> = start/pause timer, <b>F</b> = full screen.</p></section>
+</aside>
+</div>
+<div class="offline">📺 <strong>For Zoom:</strong> Open this HTML file in Chrome / Edge / Safari → in Zoom choose <strong>Share Screen</strong> → select this browser window. Use Full Screen for a clearer classroom display. The page works without an internet connection after opening.</div>
+<footer class="footer">Practice materials only — not an official MEPT question bank. © NOVA Classroom Practice</footer>
+</div>
+<script>
+'use strict';
+const topics = [
+{t:'Environmental Problems',q:['What is the biggest environmental problem in your town?','How can you save water at home?','Have you ever joined a clean-up activity?','Should people stop using plastic bags? Why?','What can we do to keep rivers and oceans clean?']},
+{t:'Education',q:['What is your favourite subject and why?','Is studying English difficult for you? Why?','Do you prefer studying alone or with friends?','Should students use mobile phones in class?','What makes a good teacher?']},
+{t:'Health',q:['What do you do to stay healthy?','How many hours should people sleep every night?','Is eating fast food every day a good idea?','Have you ever helped someone who was sick?','Which is more important, healthy food or exercise? Why?']},
+{t:'Technology',q:['How do you use your phone every day?','Can you live without the internet for one week?','Is online learning better than classroom learning?','What are the problems of using phones too much?','How can technology help students learn English?']},
+{t:'Family & Friends',q:['What do you usually do with your family?','What makes someone a good friend?','Have you ever helped a friend with a problem?','Do you prefer spending time with family or friends? Why?','Should young people listen to their parents’ advice?']},
+{t:'Food & Cooking',q:['What is your favourite food and why?','Can you cook? What dishes can you make?','Is eating at home better than eating at restaurants?','How can we stop wasting food?','Have you ever tried food from another country?']},
+{t:'Travel & Holidays',q:['Where would you like to travel in the future?','Have you ever visited a famous place in Myanmar?','Do you prefer travelling alone or with friends?','What should you take when you go on a trip?','What problems can happen when people travel?']},
+{t:'Jobs & Future',q:['What job would you like to do in the future?','Why is English important for getting a job?','Would you prefer to work in Myanmar or abroad?','What should you do before a job interview?','Is teamwork important at work? Why?']},
+{t:'Money & Shopping',q:['Do you prefer saving money or spending money?','What do you usually spend your money on?','Is shopping online better than shopping at a market?','How can students save money?','Do you think money can make people happy? Why?']},
+{t:'Safety & Emergencies',q:['What should you do if you see a fire?','Why should people wear helmets on motorcycles?','Have you ever seen a road accident?','How can we prevent accidents at home?','Why is following safety rules important?']},
+{t:'Maritime & Seafarer Life',q:['Why do some people want to become seafarers?','What problems can seafarers face at sea?','Why should crew members work together?','How can seafarers protect the ocean?','Would you prefer working on a ship or on land? Why?']},
+{t:'Daily Life & Time',q:['What do you usually do after waking up?','How do you spend your free time?','Have you ever been late for an important event?','Is it better to wake up early or stay up late?','How can students manage their time well?']},
+{t:'Sports & Hobbies',q:['What sport do you like most?','Have you ever joined a sports competition?','Do you prefer indoor or outdoor activities?','Should students play sports every week?','What new hobby would you like to try?']},
+{t:'Community & Society',q:['What problems can you see in your neighbourhood?','How can young people help their community?','Have you ever helped an older person?','Should people clean public places together?','What would you like to change in your town?']},
+{t:'Transport & Traffic',q:['How do you usually travel to school or work?','What causes traffic problems in big cities?','Is travelling by bus better than travelling by car?','How can we make roads safer?','Would you prefer walking or cycling for a short trip?']},
+{t:'Weather & Nature',q:['What is your favourite season and why?','What do you usually do on rainy days?','Have you ever experienced very bad weather?','How can people prepare for heavy rain?','Why is it important to protect forests?']},
+{t:'English & Communication',q:['Why do you want to improve your English?','What is the most difficult part of speaking English?','Have you ever spoken English with a foreigner?','Is making mistakes a normal part of learning English?','How can shy students become more confident?']},
+{t:'Social Media',q:['Which social media app do you use most?','How much time do you spend on social media?','What are the good things about social media?','Should children use social media every day?','Have you ever learned something useful from a video online?']},
+{t:'Culture & Festivals',q:['What is your favourite festival in Myanmar?','How do you usually celebrate Thingyan?','Why should young people learn about their culture?','Would you like to learn about another country’s culture?','What places would you show a foreign visitor in Myanmar?']},
+{t:'Choices & Responsibility',q:['Is it better to work alone or in a team?','Should young people help with housework?','Have you ever made a difficult decision?','What should you do if you find someone’s lost phone?','Is being honest more important than being successful? Why?']}
+];
+const bank=topics.flatMap(a=>a.q.map(q=>({topic:a.t,question:q})));
+const el=id=>document.getElementById(id);
+let deck=[],history=[],pos=-1;
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function filtered(){return bank.map((o,i)=>({o,i})).filter(x=>el('filter').value==='ALL'||x.o.topic===el('filter').value).map(x=>x.i);}
+function fresh(){deck=shuffle(filtered());history=[];pos=-1;next(true);}
+function next(force){if(!force && pos<history.length-1){pos++;render();return;}if(deck.length===0){if(el('avoid').checked){if(!confirm('You have finished this round. Shuffle the questions again?'))return;}deck=shuffle(filtered());history=[];pos=-1;}const id=deck.pop();history.push(id);pos=history.length-1;render();resetTimer();}
+function previous(){if(pos>0){pos--;render();resetTimer();}}
+function render(){const q=bank[history[pos]];if(!q)return;el('topic').textContent=q.topic;el('question').textContent=q.question;let count=filtered().length;el('counter').textContent='Question '+(pos+1)+' / '+count;el('remaining').textContent=deck.length+' questions remaining';el('progress').style.width=((count-deck.length)/count*100)+'%';el('prev').disabled=pos<=0;}
+for(const t of topics){const o=document.createElement('option');o.value=t.t;o.textContent=t.t;el('filter').appendChild(o);}el('filter').addEventListener('change',fresh);el('avoid').addEventListener('change',fresh);el('next').addEventListener('click',()=>next(false));el('prev').addEventListener('click',previous);el('shuffle').addEventListener('click',fresh);
+el('hints').addEventListener('click',()=>{const x=el('hintBox');x.hidden=!x.hidden;el('hints').textContent=x.hidden?'💡 Show Answer Steps':'💡 Hide Answer Steps';});
+el('copy').addEventListener('click',async()=>{let q=bank[history[pos]];try{await navigator.clipboard.writeText(q.topic+' — '+q.question);el('copy').textContent='✓ Copied';setTimeout(()=>el('copy').textContent='⧉ Copy Question',1100)}catch(err){window.prompt('Copy this question:',q.question)}});
+const list=el('allList');for(let t of topics){let h=document.createElement('h3');h.textContent=t.t;list.appendChild(h);let ol=document.createElement('ol');for(let q of t.q){let li=document.createElement('li');li.textContent=q;ol.appendChild(li)}list.appendChild(ol);}el('listToggle').addEventListener('click',()=>{list.classList.toggle('open');el('listToggle').textContent=list.classList.contains('open')?'☷ Hide All Questions':'☷ View All Questions'});
+function toggleFullscreen(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.().catch(()=>document.body.classList.toggle('fullscreen'));}else document.exitFullscreen?.();}el('fullscreen').addEventListener('click',toggleFullscreen);
+let timeLeft=45,interval=null;function displayTime(){el('timer').textContent='00:'+String(timeLeft).padStart(2,'0');if(timeLeft>=60){el('timer').textContent=String(Math.floor(timeLeft/60)).padStart(2,'0')+':'+String(timeLeft%60).padStart(2,'0');}el('timer').classList.toggle('alert',timeLeft<=10)}function pause(){if(interval){clearInterval(interval);interval=null;}el('start').textContent='▶ Start';}function resetTimer(){pause();timeLeft=Number(el('seconds').value);displayTime();}function startPause(){if(interval){pause();return;}if(timeLeft<=0)timeLeft=Number(el('seconds').value);el('start').textContent='⏸ Pause';displayTime();interval=setInterval(()=>{timeLeft--;displayTime();if(timeLeft<=0){pause();el('timer').textContent='TIME!';}},1000)}el('start').addEventListener('click',startPause);el('resetTimer').addEventListener('click',resetTimer);el('seconds').addEventListener('change',resetTimer);
+document.addEventListener('keydown',e=>{if(e.target.matches('select,input,textarea,button'))return;if(e.code==='Space'){e.preventDefault();next(false)}else if(e.key.toLowerCase()==='t'){startPause()}else if(e.key.toLowerCase()==='f'){toggleFullscreen()}else if(e.key==='ArrowLeft'){previous()}});
+fresh();resetTimer();
+</script>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import {
+    getAuth,
+    onAuthStateChanged,
+    signInWithEmailAndPassword,
+    signOut
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBdfgLfg2DqrjivrGAu2WmFAIWzsK-bjiM",
+    authDomain: "nova-9a7ca.firebaseapp.com",
+    projectId: "nova-9a7ca",
+    storageBucket: "nova-9a7ca.firebasestorage.app",
+    messagingSenderId: "339434572798",
+    appId: "1:339434572798:web:4c39b0ab5e040e6a6cceaf"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const loginPanel = document.getElementById('novaLoginPanel');
+  const protectedApp = document.getElementById('protectedApp');
+  const authToolbar = document.getElementById('novaAuthToolbar');
+  const loginForm = document.getElementById('novaLoginForm');
+  const loginMessage = document.getElementById('novaLoginMessage');
+  const loginButton = document.getElementById('novaLoginButton');
+
+  onAuthStateChanged(auth, (user) => {
+    if (user) {
+      loginPanel.hidden = true;
+      protectedApp.hidden = false;
+      authToolbar.hidden = false;
+      document.getElementById('novaSignedInAs').textContent = 'Signed in: ' + (user.email || 'User');
+      loginMessage.textContent = '';
+    } else {
+      loginPanel.hidden = false;
+      protectedApp.hidden = true;
+      authToolbar.hidden = true;
+    }
+  });
+
+  loginForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    loginMessage.textContent = 'Logging in…';
+    loginButton.disabled = true;
+    try {
+      const email = document.getElementById('novaEmail').value.trim();
+      const password = document.getElementById('novaPassword').value;
+      await signInWithEmailAndPassword(auth, email, password);
+      loginMessage.textContent = '';
+    } catch (error) {
+      const messages = {
+        'auth/invalid-credential': 'Email သို့မဟုတ် Password မှားနေပါတယ်။',
+        'auth/user-not-found': 'ဒီ Email နဲ့ Account မတွေ့ပါ။',
+        'auth/wrong-password': 'Password မှားနေပါတယ်။',
+        'auth/invalid-email': 'Email ပုံစံ မှားနေပါတယ်။',
+        'auth/too-many-requests': 'အကြိမ်များစွာ ကြိုးစားထားပါတယ်။ ခဏစောင့်ပြီး ပြန်စမ်းပါ။',
+        'auth/network-request-failed': 'Internet ချိတ်ဆက်မှုကို စစ်ဆေးပါ။'
+      };
+      loginMessage.textContent = messages[error.code] || 'Login မအောင်မြင်ပါ။ Email နဲ့ Password ကို ပြန်စစ်ပါ။';
+    } finally {
+      loginButton.disabled = false;
+    }
+  });
+
+  document.getElementById('novaLogout').addEventListener('click', async () => {
+    await signOut(auth);
+  });
+</script>
+
+</body>
+</html>
